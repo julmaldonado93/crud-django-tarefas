@@ -1,6 +1,6 @@
 # CRUD Django - Gerenciador de Tarefas
 
- ⚠️ Este projeto foi desenvolvido exclusivamente para fins de estudo e prática,
+ > ⚠️ Este projeto foi desenvolvido exclusivamente para fins de estudo e prática,
  como parte do meu aprendizado em Python e Django. Não representa um projeto profissional.
 
  ## 🎯 Objetivo
