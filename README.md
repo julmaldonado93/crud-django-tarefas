@@ -1,6 +1,12 @@
 # CRUD Django - Gerenciador de Tarefas
 
-Aplicação web de gerenciamento de tarefas desenvolvida com Django e Python.
+> ⚠️ Este projeto foi desenvolvido exclusivamente para fins de estudo e prática,
+> como parte do meu aprendizado em Python e Django. Não representa um projeto profissional.
+>
+> ## 🎯 Objetivo
+
+Projeto desenvolvido para praticar os conceitos básicos do Django, 
+como models, views, templates, urls e operações CRUD.
 
 ## 📋 Funcionalidades
 
@@ -58,6 +64,3 @@ http://127.0.0.1:8000/tarefas/
 | completo | BooleanField | Status da tarefa (True/False) |
 | data_criacao | DateTimeField | Gerada automaticamente |
 
-## 👨‍💻 Autor
-
-Julio Maldonado - [GitHub](https://github.com/julmaldonado93)
